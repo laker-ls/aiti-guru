@@ -1,0 +1,16 @@
+.progress-bar {
+  img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    animation: progress-rotate 1200ms linear infinite;
+    transform-origin: 50% 50%;
+  }
+}
+
+@keyframes progress-rotate {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}

@@ -1,0 +1,277 @@
+html body {
+  background: #F9F9F9;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-card {
+  width: 515px;
+  padding: 6px;
+  background-color: #FFF;
+  border-radius: 40px;
+  box-shadow: 0 24px 32px 0 #0000000A;
+
+  &__outline {
+    padding: 48px;
+    position: relative;
+    background: linear-gradient(180deg, #23232308, #23232300);
+    border-radius: 34px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 34px;
+      border: 1px solid transparent;
+      background: linear-gradient(180deg, #EDEDED, #EDEDED00) border-box;
+      mask:
+        linear-gradient(#000, #000) padding-box,
+        linear-gradient(#000, #000);
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+  }
+
+  &__header {
+    text-align: center;
+
+    &__logo {
+      display: inline-flex;
+      padding: 9px;
+      position: relative;
+      background: linear-gradient(360deg, rgba(35, 35, 35, 0) 50%, rgba(35, 35, 35, 0.06) 100%),
+      linear-gradient(0deg, #FFFFFF, #FFFFFF);
+
+      border-radius: 100%;
+      box-shadow: 0 0 0 2px #FFFFFF, 0 12px 8px 0 #00000008;
+
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 100%;
+        border: 1px solid transparent;
+        background: linear-gradient(180deg, #EDEDEDB2, #EDEDED00) border-box;
+
+        mask:
+            linear-gradient(#000, #000) padding-box,
+            linear-gradient(#000, #000);
+        mask-composite: exclude;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+    }
+
+    &__text {
+      margin: 32px 0;
+
+      &__title {
+        margin: 0 0 12px;
+        font-family: 'Inter SemiBold', sans-serif;
+        font-weight: 600;
+        font-size: 40px;
+        line-height: 110%;
+        letter-spacing: -0.51px;
+        color: #232323;
+      }
+
+      &__subtitle {
+        font-family: 'Inter Regular', sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 150%;
+        color: #CBC7C7;
+      }
+    }
+  }
+
+  &__body {
+    margin: 0 10px 32px 10px;
+
+    &__field {
+      margin-bottom: 16px;
+
+      &__label {
+        margin-bottom: 6px;
+        display: block;
+        font-family: 'Inter Medium', sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 150%;
+        letter-spacing: -0.46px;
+      }
+
+      &__container {
+        position: relative;
+
+        &__input {
+          padding: 12px 52px 12px 54px;
+          border-radius: 12px;
+          border: 2px solid #EDEDED;
+          font-size: 18px;
+          font-family: 'Inter Medium', sans-serif;
+          font-weight: 500;
+          line-height: 150%;
+          letter-spacing: -0.46px;
+          background: #FFF;
+          width: 100%;
+          box-sizing: border-box;
+
+          &:focus {
+            outline: none;
+            border-color: #cccccc;
+          }
+        }
+
+        &__user-icon, &__lock-icon {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          left: 16px;
+        }
+
+        &__close-btn, &__eye-btn {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          right: 24px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    &__checkbox {
+      margin: 20px 0;
+      height: 24px;
+      display: flex;
+      align-items: center;
+
+      &__label {
+        font-family: 'Inter Regular', sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        color: #9C9C9C;
+      }
+
+      &__input {
+        display: none;
+      }
+
+      &__text {
+        padding-left: 32px;
+        position: relative;
+        line-height: 16px;
+
+        &::before {
+          content: '';
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 20px;
+          height: 20px;
+          border: 2px solid #D7D7D7;
+          border-radius: 4px;
+          background: #FFF;
+          box-sizing: border-box;
+          cursor: pointer;
+        }
+
+        &::after {
+          content: '';
+          position: absolute;
+          left: 6px;
+          top: 40%;
+          transform: translateY(-50%) rotate(45deg);
+          width: 6px;
+          height: 10px;
+          border-right: 2px solid transparent;
+          border-bottom: 2px solid transparent;
+          opacity: 0;
+          cursor: pointer;
+        }
+      }
+
+      &__input:checked + &__text::before {
+        background: #242EDB;
+        border-color: #242EDB;
+      }
+
+      &__input:checked + &__text::after {
+        border-right-color: #fff;
+        border-bottom-color: #fff;
+        opacity: 1;
+      }
+    }
+
+    &__submit-btn {
+      margin-bottom: 16px;
+      padding: 16px 8px;
+      width: 100%;
+      background-color: #242EDB;
+      border: 1px solid #242EDB;
+      color: #FFF;
+      border-radius: 12px;
+      max-height: 54px;
+      cursor: pointer;
+
+      font-family: "Inter SemiBold", sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 120%;
+
+      &:hover {
+
+      }
+    }
+
+    &__separator-text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9E9E9E;
+      gap: 10px;
+      font-size: 16px;
+      height: 24px;
+
+      &::before, &::after {
+        content: "";
+        margin-top: 4px;
+        flex: 1 1 0;
+        height: 1px;
+        background: #EDEDED;
+        display: block;
+      }
+    }
+  }
+
+  &__footer {
+    &__register-link {
+      text-align: center;
+      font-family: 'Inter Regular', sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      color: #6C6C6C;
+      text-decoration: none;
+      line-height: 150%;
+
+      a {
+        font-family: "Inter Medium", sans-serif;
+        color: #242EDB;
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+    }
+  }
+}
+

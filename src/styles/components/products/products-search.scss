@@ -1,0 +1,51 @@
+.products {
+  background-color: #F6F6F6;
+  font-family: 'Inter Regular', sans-serif;
+
+  &__search {
+    margin: 20px 0 30px;
+    padding: 26px 433px;
+    position: relative;
+    text-align: center;
+    background-color: #FFF;
+
+    &__title {
+      margin: 0;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 30px;
+
+      font-weight: 700;
+      font-size: 24px;
+    }
+
+    &__input {
+      position: relative;
+
+      input {
+        padding: 12px 20px 12px 52px;
+        width: 100%;
+        border-radius: 8px;
+        border: none;
+        background-color: #F3F3F3;
+
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 24px;
+
+        &:focus {
+          outline: none;
+          background-color: #ececec;
+        }
+      }
+
+      &__icon {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 20px;
+      }
+    }
+  }
+}

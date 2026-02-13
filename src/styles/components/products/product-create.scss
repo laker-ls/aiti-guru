@@ -1,0 +1,111 @@
+.product-add {
+  &__overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+    padding: 24px;
+  }
+
+  &__dialog {
+    width: 480px;
+    max-width: 100%;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.2);
+    padding: 20px 20px 18px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+
+  &__title {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 600;
+  }
+
+  &__form-row {
+    display: flex;
+    flex-direction: column;
+
+    &--spaced {
+      margin-bottom: 8px;
+    }
+  }
+
+  &__label {
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 6px;
+  }
+
+  &__input {
+    height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #EDEDED;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #111;
+    background: #fff;
+    box-sizing: border-box;
+  }
+
+  &__input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.08);
+    border-color: #6366f1;
+  }
+
+  &__error {
+    color: #b91c1c;
+    background: rgba(185,28,28,0.05);
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+  }
+
+  &__actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 96px;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    background: #f3f4f6;
+    color: #111827;
+
+    &--primary {
+      background: #6366f1;
+      color: #fff;
+      border-color: transparent;
+    }
+
+    &--ghost {
+      background: transparent;
+      color: #374151;
+      border: 1px solid #e5e7eb;
+    }
+  }
+
+  @media (max-width: 420px) {
+    &__dialog {
+      padding: 16px;
+    }
+    &__btn { min-width: 72px; height: 36px; }
+  }
+}
